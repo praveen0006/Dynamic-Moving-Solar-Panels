@@ -1,0 +1,15 @@
+# Arduino ignores
+*.hex
+*.elf
+*.bin
+*.out
+*.map
+
+# IDEs
+.vscode/
+build/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
